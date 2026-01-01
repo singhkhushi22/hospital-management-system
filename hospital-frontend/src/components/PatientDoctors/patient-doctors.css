@@ -1,0 +1,12 @@
+.patient-doctors-page { padding: 20px; }
+.doctor-list { display: flex; flex-wrap: wrap; gap: 16px; }
+.doctor-card {
+  background: #fff;
+  padding: 16px;
+  border-radius: 10px;
+  box-shadow: 0 6px 18px rgba(36,59,85,0.06);
+  width: 250px;
+}
+.doctor-card h3 { margin-bottom: 8px; }
+.doctor-card p { margin: 4px 0; font-size: 14px; color: #374151; }
+.doctor-card .btn { margin-top: 8px; width: 100%; }

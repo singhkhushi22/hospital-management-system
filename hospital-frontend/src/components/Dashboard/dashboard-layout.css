@@ -1,0 +1,125 @@
+/* dashboard-layout.css */
+
+:root {
+    --sidebar-width: 260px;
+    --header-height: 60px;
+    --primary-color: #3182ce;
+    --sidebar-bg: #2d3748; /* Dark/Navy background */
+    --text-color-light: #f7fafc;
+    --text-color-active: #a0aec0;
+}
+
+/* --- Overall Layout Structure --- */
+
+.dashboard-container {
+    display: flex;
+    min-height: 100vh;
+    background-color: #edf2f7; /* Light gray background for main area */
+}
+
+/* --- Sidebar Styles --- */
+
+.sidebar {
+    width: var(--sidebar-width);
+    background-color: var(--sidebar-bg);
+    color: var(--text-color-light);
+    flex-shrink: 0; /* Prevents sidebar from shrinking */
+    padding-top: 20px;
+}
+
+.sidebar-header {
+    text-align: center;
+    padding: 0 20px 20px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-header h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: white;
+    margin: 0;
+}
+
+.nav-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.nav-item {
+    margin-bottom: 8px;
+}
+
+.nav-link {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    color: var(--text-color-active);
+    text-decoration: none;
+    font-size: 1rem;
+    transition: background-color 0.2s, color 0.2s;
+}
+
+.nav-link:hover {
+    background-color: #3f4a5b;
+    color: var(--text-color-light);
+}
+
+.nav-link.active {
+    background-color: var(--primary-color); 
+    color: white;
+    font-weight: 600;
+}
+
+.nav-icon {
+    margin-right: 12px;
+    font-size: 1.2rem;
+}
+
+/* --- Main Content Area --- */
+
+.main-content {
+    flex-grow: 1; /* Takes up remaining space */
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- Header Bar Styles --- */
+
+.header-bar {
+    height: var(--header-height);
+    background-color: white;
+    border-bottom: 1px solid var(--border-color);
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 0 30px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+.user-info {
+    font-size: 1rem;
+    color: var(--text-dark);
+    font-weight: 500;
+}
+
+.logout-btn {
+    margin-left: 20px;
+    background: none;
+    border: none;
+    color: var(--primary-color);
+    cursor: pointer;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+.logout-btn:hover {
+    background-color: #e6fffa;
+}
+
+/* Content wrapper where modules like DoctorManagementPage load */
+.content-wrapper {
+    padding: 20px;
+    flex-grow: 1;
+}

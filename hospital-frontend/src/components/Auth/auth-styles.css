@@ -1,0 +1,134 @@
+/* auth-styles.css */
+
+/* VARIABLES for easy theme changes */
+:root {
+    --primary-blue: #3182ce;
+    --secondary-blue: #4299e1;
+    --background-light: #f7f9fc;
+    --text-dark: #4a5568;
+    --text-medium: #718096;
+    --border-light: #e2e8f0;
+    --shadow-soft: 0 4px 20px rgba(0, 0, 0, 0.1), 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+/* Global container for centering and background */
+.page-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: var(--background-light);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 1rem;
+}
+
+/* Auth Card - The main white box */
+.auth-card {
+    background-color: #ffffff;
+    border-radius: 20px; 
+    box-shadow: var(--shadow-soft);
+    width: 100%;
+    max-width: 420px; 
+    padding: 40px;
+}
+
+/* Header Styling */
+.header {
+    text-align: center;
+    margin-bottom: 32px;
+}
+.header h1 {
+    font-size: 1.5rem; 
+    font-weight: 700;
+    color: var(--text-dark);
+    margin-top: 8px;
+    margin-bottom: 0;
+}
+.subtitle {
+    font-size: 1rem; 
+    color: var(--text-medium);
+    margin-top: 4px;
+    margin-bottom: 0;
+}
+.icon-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 16px;
+}
+.logo-icon {
+    color: var(--secondary-blue); 
+    font-size: 2.5rem;
+    padding: 10px;
+    background-color: #ebf8ff; 
+    border-radius: 50%;
+}
+
+/* Form Layout (Vertical Stacking) */
+.auth-form {
+    display: flex;
+    flex-direction: column;
+    gap: 16px; 
+}
+
+/* Input Fields and Select */
+.input-field,
+.select-field {
+    width: 100%;
+    padding: 14px 16px; 
+    border: 1px solid var(--border-light); 
+    border-radius: 8px;
+    font-size: 1rem;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box; 
+}
+.input-field:focus,
+.select-field:focus {
+    outline: none;
+    border-color: var(--secondary-blue); 
+    box-shadow: 0 0 0 2px rgba(66, 153, 225, 0.3);
+}
+.select-field {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none; 
+}
+
+/* Primary Button */
+.primary-button {
+    width: 100%;
+    padding: 16px 20px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    color: #ffffff;
+    background-color: var(--primary-blue); 
+    cursor: pointer;
+    transition: background-color 0.3s;
+    margin-top: 8px; 
+}
+.primary-button:hover:not(:disabled) {
+    background-color: #2c5282; 
+}
+.primary-button:disabled {
+    background-color: #90cdf4; 
+    cursor: not-allowed;
+}
+
+/* Footer Link */
+.footer-link {
+    margin-top: 24px;
+    text-align: center;
+    color: var(--text-medium);
+    font-size: 0.95rem;
+}
+.toggle-link {
+    color: var(--primary-blue); 
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+}
+.toggle-link:hover {
+    text-decoration: underline;
+}
